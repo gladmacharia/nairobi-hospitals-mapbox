@@ -1,4 +1,4 @@
-mapboxgl.accessToken = 'pk.your_token; // pk.... token from your Mapbox account
+mapboxgl.accessToken = 'pk.your_token'; // pk.... token from your Mapbox account
 
 const DATA_URL = 'data/nairobi_health_facilities.geojson';
 
